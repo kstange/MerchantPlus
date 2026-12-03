@@ -213,6 +213,12 @@ function Addon:UpdateFrame()
 		return
 	end
 
+	-- Check for the TSM tab and move ours over if needed
+        if TSMMerchantFrameTab then
+		MerchantPlusTab:ClearAllPoints()
+		MerchantPlusTab:SetPoint("TOPLEFT", TSMMerchantFrameTab, "TOPRIGHT", 3, 0)
+	end
+
 	-- Check if our tab is selected
 	local show = PanelTemplates_GetSelectedTab(MerchantPlusTabFrame) == 1
 

@@ -1,3 +1,7 @@
+# Version 12.1.7.1
+
+- Fixed an issue where the new tab button for TSM overlaps with the Merchant Plus tab button
+
 # Version 12.1.7.0
 
 - Updated TOC for Retail 12.1.7
